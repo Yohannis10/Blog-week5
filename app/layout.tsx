@@ -57,7 +57,7 @@ export default function RootLayout({
 
         { children}
 
-        <Link href= "/Comment"> <button className=" bg-blue-600 p-2.5 m-5 hover:bg-red-700 rounded-2xl">comment Here</button></Link>
+        <Link href= "/CommentForm"> <button className=" bg-blue-600 p-2.5 m-5 hover:bg-red-700 rounded-2xl">comment Here</button></Link>
         
      
       
